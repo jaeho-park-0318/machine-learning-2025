@@ -1,0 +1,9 @@
+jupyter
+matplotlib
+numpy
+torch
+torchvision
+h5py
+imageio
+pillow
+
